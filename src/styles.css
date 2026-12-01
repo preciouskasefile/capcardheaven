@@ -1,0 +1,243 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #0d0f14;
+  color: #e2e8f0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+}
+
+/* Top Hamburger Bar */
+.top-bar {
+  height: 34px;
+  background: #161922;
+  border-bottom: 1px solid #262b38;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8px;
+  user-select: none;
+  z-index: 100;
+}
+
+.menu-wrapper {
+  position: relative;
+}
+
+.hamburger-btn {
+  background: transparent;
+  border: none;
+  color: #e2e8f0;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.hamburger-btn:hover {
+  background: #262b38;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 32px;
+  left: 0;
+  width: 260px;
+  background: #1a1e29;
+  border: 1px solid #333a4d;
+  border-radius: 6px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dropdown-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: #94a3b8;
+  padding: 4px 8px;
+  border-bottom: 1px solid #262b38;
+}
+
+.dropdown-header button {
+  background: none;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.dropdown-item {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: #f8fafc;
+  text-align: left;
+  padding: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dropdown-item:hover {
+  background: #3b82f6;
+}
+
+.dropdown-empty {
+  padding: 10px;
+  font-size: 13px;
+  color: #64748b;
+  text-align: center;
+}
+
+.window-title {
+  flex: 1;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+.window-controls {
+  display: flex;
+  gap: 4px;
+}
+
+.window-controls button {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  width: 28px;
+  height: 24px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.window-controls button:hover {
+  background: #262b38;
+  color: #fff;
+}
+
+.window-controls .close-btn:hover {
+  background: #ef4444;
+}
+
+/* Tiling Workspace */
+.workspace {
+  flex: 1;
+  min-height: 0;
+  padding: 6px;
+  display: flex;
+}
+
+.split-container {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  gap: 6px;
+}
+
+.split-pane {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+}
+
+/* Camera Tile */
+.camera-tile {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  border: 2px solid #262b38;
+  border-radius: 6px;
+  overflow: hidden;
+  transition: border-color 0.15s ease;
+}
+
+.camera-tile.focused {
+  border-color: #38bdf8;
+}
+
+.camera-tile video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.tile-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 6px 10px;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.75), transparent);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.camera-tile:hover .tile-overlay {
+  opacity: 1;
+}
+
+.tile-title {
+  font-size: 12px;
+  font-weight: 500;
+  text-shadow: 0 1px 2px #000;
+}
+
+.tile-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.tile-actions button {
+  background: rgba(15, 23, 42, 0.8);
+  border: 1px solid #334155;
+  color: #fff;
+  border-radius: 4px;
+  padding: 2px 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.tile-actions button:hover {
+  background: #334155;
+}
+
+.empty-state {
+  margin: auto;
+  color: #64748b;
+  font-size: 14px;
+}

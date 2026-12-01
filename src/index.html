@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>capcardheaven</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="main.js" defer></script>
+  </head>
+
+  <body>
+
+    <div class="app-shell">
+
+      <header class="top-bar">
+        <div class="menu-wrapper">
+          <button id="hamburger-btn" class="hamburger-btn" aria-label="Menu">☰</button>
+          <div id="dropdown-menu" class="dropdown-menu hidden">
+            <div class="dropdown-header">
+              <span>Add Capture Card</span>
+              <button id="refresh-btn" title="Rescan Devices">↻</button>
+            </div>
+            <div id="device-list"></div>
+          </div>
+        </div>
+
+        <span class="window-title" data-tauri-drag-region>capcardheaven</span>
+
+        <div class="window-controls">
+          <button id="min-btn" title="Minimize">⏷</button>
+          <button id="max-btn" title="Maximize">◇</button>
+          <button id="close-btn" class="close-btn" title="Close">✕</button>
+        </div>
+      </header>
+
+      <main id="workspace" class="workspace">
+        <div class="empty-state">
+          Click <strong>☰</strong> at the top left to add a capture card.
+        </div>
+      </main>
+    </div>
+
+  </body>
+</html>
