@@ -1,7 +1,5 @@
-# Tauri + Vanilla
+Tauri capture card viewer, split screen.
 
-This template should help get you started developing with Tauri in vanilla HTML, CSS and Javascript.
+Many current issues. Working on windows port.
 
-## Recommended IDE Setup
-
-- [VS Code](https://code.visualstudio.com/) + [Tauri](https://marketplace.visualstudio.com/items?itemName=tauri-apps.tauri-vscode) + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer)
+This tool does not currently work.
